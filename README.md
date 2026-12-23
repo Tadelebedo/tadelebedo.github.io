@@ -26,6 +26,11 @@ If OpenAlex is down, or the citations suddenly drop, the site keeps the numbers 
 
 **Never put your OpenAlex key in these files.** The site does not need it, and anyone could copy it from a public page.
 
+## Google Search
+
+- `sitemap.xml` and `robots.txt` tell search engines which page to read. If you move to your own domain, change the address in both files too.
+- The line `google-site-verification` near the top of `index.html` proves to Google Search Console that the site is yours. Do not remove it.
+
 ## What you change yourself
 
 Open `numbers.json` on GitHub, choose the pencil, change the number and commit. It holds the Earth Engine researchers and the theses you have supervised.
