@@ -1,6 +1,6 @@
 # Tadele Bedo Gelete: personal website
 
-One page (`index.html`), one image folder (`sat`) and one small file of numbers (`numbers.json`). There is nothing to build or install.
+A home page (`index.html`), study pages (`studies`), one image folder (`sat`) and one small file of numbers (`numbers.json`). There is nothing to build or install.
 
 ## Put it online with GitHub Pages
 
@@ -30,6 +30,12 @@ If OpenAlex is down, or the citations suddenly drop, the site keeps the numbers 
 
 - `sitemap.xml` and `robots.txt` tell search engines which page to read. If you move to your own domain, change the address in both files too.
 - The line `google-site-verification` near the top of `index.html` proves to Google Search Console that the site is yours. Do not remove it.
+
+## Study pages
+
+`studies/` holds one plain-language page for each published study, plus a list of all of them. Each page has its own title, so it can be found by its own topic on Google. To correct a sentence, open that page's `index.html` on GitHub, choose the pencil, edit and commit.
+
+The file with a long name that ends in `.txt` lets Bing and other search engines accept updates from this site. Leave it in place.
 
 ## What you change yourself
 
