@@ -1,0 +1,37 @@
+# Tadele Bedo Gelete: personal website
+
+One page (`index.html`), one image folder (`sat`) and one small file of numbers (`numbers.json`). There is nothing to build or install.
+
+## Put it online with GitHub Pages
+
+1. On GitHub, create a new **public** repository named exactly `tadelebedo.github.io`.
+2. Choose **Add file**, then **Upload files**. Drag in `index.html`, `numbers.json`, `.nojekyll`, this `README.md` and the whole `sat` folder, then commit. `.nojekyll` is a hidden file; the site also works without it.
+3. Open **Settings**, then **Pages**. Set the source to **Deploy from a branch**, branch `main`, folder `/ (root)`, and save.
+4. After a minute or two the site opens at https://tadelebedo.github.io/
+
+## Use your own domain later
+
+1. Buy the domain, then type it under **Settings**, **Pages**, **Custom domain**, and follow the DNS steps shown there.
+2. In `index.html`, replace `https://tadelebedo.github.io/` with your new address. It appears near the top of the file.
+3. When you have an email address at the domain, replace `tadelebedo@gmail.com` in `index.html`.
+
+## What updates by itself
+
+Once the site is on GitHub Pages, it reads these when someone visits (at most once a day per visitor):
+
+- **Articles**, from your ORCID record. Add a new journal article with its DOI to ORCID and it appears on the site.
+- **Citations, h-index and "Cited n times"**, from OpenAlex. They can differ a little from Google Scholar, which does not let websites read its numbers.
+
+If OpenAlex is down, or the citations suddenly drop, the site keeps the numbers saved in `index.html`.
+
+**Never put your OpenAlex key in these files.** The site does not need it, and anyone could copy it from a public page.
+
+## What you change yourself
+
+Open `numbers.json` on GitHub, choose the pencil, change the number and commit. It holds the Earth Engine researchers and the theses you have supervised.
+
+## Credits
+
+- Satellite images: contains modified Copernicus Sentinel data 2026 (Sentinel-2B, 1 October 2026).
+- Land cover: © ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium. Licence: CC BY 4.0.
+- Country borders: Natural Earth (public domain). Map library: Leaflet. Typeface: Archivo.
