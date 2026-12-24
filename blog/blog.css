@@ -1,0 +1,18 @@
+/* Blog pages. Colours, type and the page frame come from ../studies/study.css */
+.head .when{margin-top:16px;font-size:17px;color:#d5e5e5}
+.post{padding-block:clamp(28px,4vw,52px) clamp(30px,4vw,56px);max-width:42em}
+.post>*{margin:0}.post>*+*{margin-top:18px}.post>*+h2{margin-top:42px}.post>*+h3,.post>*+h4,.post>*+h5{margin-top:32px}.post>h2+*,.post>h3+*,.post>h4+*{margin-top:12px}
+.post h2,.post h3,.post h4{line-height:1.2}.post h2{font-size:clamp(23px,2.5vw,29px)}.post h3{font-size:21px}.post h4{font-size:18px;font-weight:700}.nb{white-space:nowrap}
+.post p,.post li,.post blockquote{overflow-wrap:anywhere}
+.post ul,.post ol{padding-left:1.35em}.post ul{list-style:disc}.post li+li{margin-top:7px}.post li>ul,.post li>ol{margin-top:7px}.post li:has(>input){list-style:none;margin-left:-1.2em}
+.post img{max-width:100%;height:auto;display:block}.post blockquote{padding:2px 0 2px 20px;border-left:4px solid var(--crop);color:var(--mute)}
+.post hr{border:0;border-top:1px solid var(--line);margin-block:34px 16px}
+.post code,.post kbd{font:500 .88em/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--soil);padding:.12em .35em}
+.post pre{margin:0;max-width:100%;overflow-x:auto;background:var(--soil);padding:16px 18px;font-size:16px;tab-size:2}.post pre code{padding:0;background:none}.post pre,.post pre *{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;line-height:1.55}.post .highlight pre{font-size:15px}
+.pl-c{color:var(--mute)}.pl-k,.pl-ent{color:var(--link)}.pl-s,.pl-pds{color:light-dark(#1c6240,#9bd8ae)}.pl-c1,.pl-en,.pl-smi{color:light-dark(#0b5570,#8fd0e8)}
+.post div.math{overflow-x:auto;overflow-y:hidden;padding-block:4px}.post div.math .katex-display{margin:0;text-align:left}.post details{border-block:1px solid var(--line);padding:12px 0}.post summary{cursor:pointer;font-weight:650}
+.talk{border-top:1px solid var(--line);padding-block:34px 40px}.talk h2{font-size:clamp(23px,2.5vw,29px)}.talk p{max-width:42em;margin-top:10px}.talk .alt{font-size:16px}.gis{margin-top:24px;max-width:760px;min-height:150px}.giscus,.giscus-frame{width:100%;border:0}.giscus-frame{color-scheme:light dark}
+.more li{color:var(--mute)}
+.posts{padding-block:clamp(14px,2vw,26px) 60px}.posts li{padding:26px 0;border-bottom:1px solid var(--line)}.posts li.pic{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:20px 44px;align-items:start}.posts h2{font-size:clamp(23px,2.4vw,28px)}.posts li p{max-width:40em;margin-top:8px}.posts .d{color:var(--mute);font-size:16px}
+.posts img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}.none{padding-block:24px;max-width:38em}
+@media(max-width:700px){.posts li.pic{grid-template-columns:1fr}.posts li.pic img{order:-1}}

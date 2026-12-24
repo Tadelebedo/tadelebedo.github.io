@@ -1,0 +1,44 @@
+# Turns posts written in GitHub Discussions (category "Announcements") into pages under /blog/.
+# Runs when the owner writes, edits or deletes a post. It can also be started by hand from the Actions tab.
+name: Publish blog
+on:
+  discussion:
+    types: [created, edited, deleted, category_changed]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/blog/**', '.github/workflows/blog.yml']
+permissions:
+  contents: write
+  discussions: read
+  pages: write
+concurrency:
+  group: blog
+jobs:
+  publish:
+    # Other people's discussions never start a build.
+    if: github.event_name != 'discussion' || github.event.discussion.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - run: pip install -q beautifulsoup4==4.15.0 pillow==13.0.0
+      - name: Build the pages
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python .github/blog/build_blog.py
+      - name: Save and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A blog
+          if git diff --cached --quiet; then echo "Nothing new to publish"; exit 0; fi
+          git commit -qm "Update blog"
+          git pull -q --rebase
+          git push -q
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "GitHub Pages starts its own build after the push"

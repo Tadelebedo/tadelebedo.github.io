@@ -37,6 +37,17 @@ If OpenAlex is down, or the citations suddenly drop, the site keeps the numbers 
 
 The file with a long name that ends in `.txt` lets Bing and other search engines accept updates from this site. Leave it in place.
 
+## Blog
+
+Posts are written in this repository's **Discussions**, and `.github/workflows/blog.yml` turns them into pages under `blog/` in a minute or two.
+
+- **New post:** open [a new discussion in Announcements](https://github.com/Tadelebedo/tadelebedo.github.io/discussions/new?category=announcements). The title is the headline, the text is the post. Drag pictures into the text.
+- **Edit or delete:** edit or delete the discussion. The page follows, and its address stays the same.
+- **Hold a post back:** start the title with `Draft:`. It stays off the website, but people can still see it on GitHub.
+- **Comments and reactions** come through [giscus](https://giscus.app) and are stored in the same discussion. Hide, delete or lock them there.
+
+Only discussions written by the owner of this repository become posts. Do not edit the files in `blog/` by hand, because the next post replaces them.
+
 ## What you change yourself
 
 Open `numbers.json` on GitHub, choose the pencil, change the number and commit. It holds the Earth Engine researchers and the theses you have supervised.

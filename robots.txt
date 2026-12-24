@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://tadelebedo.github.io/sitemap.xml
+Sitemap: https://tadelebedo.github.io/blog/sitemap.xml
