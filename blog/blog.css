@@ -8,7 +8,7 @@
 .post img{max-width:100%;height:auto;display:block}.post blockquote{padding:2px 0 2px 20px;border-left:4px solid var(--crop);color:var(--mute)}
 .post hr{border:0;border-top:1px solid var(--line);margin-block:34px 16px}
 .post code,.post kbd{font:500 .88em/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--soil);padding:.12em .35em}
-.post pre{margin:0;max-width:100%;overflow-x:auto;background:var(--soil);padding:16px 18px;font-size:16px;tab-size:2}.post pre code{padding:0;background:none}.post pre,.post pre *{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;line-height:1.55}.post .highlight pre{font-size:15px}
+.post .highlight pre{margin:0}.post pre{max-width:100%;overflow-x:auto;background:var(--soil);padding:16px 18px;font-size:16px;tab-size:2}.post pre code{padding:0;background:none}.post pre,.post pre *{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;line-height:1.55}.post .highlight pre{font-size:15px}
 .pl-c{color:var(--mute)}.pl-k,.pl-ent{color:var(--link)}.pl-s,.pl-pds{color:light-dark(#1c6240,#9bd8ae)}.pl-c1,.pl-en,.pl-smi{color:light-dark(#0b5570,#8fd0e8)}
 .post div.math{overflow-x:auto;overflow-y:hidden;padding-block:4px}.post div.math .katex-display{margin:0;text-align:left}.post details{border-block:1px solid var(--line);padding:12px 0}.post summary{cursor:pointer;font-weight:650}
 .talk{border-top:1px solid var(--line);padding-block:34px 40px}.talk h2{font-size:clamp(23px,2.5vw,29px)}.talk p{max-width:42em;margin-top:10px}.talk .alt{font-size:16px}.gis{margin-top:24px;max-width:760px;min-height:150px}.giscus,.giscus-frame{width:100%;border:0}.giscus-frame{color-scheme:light dark}
