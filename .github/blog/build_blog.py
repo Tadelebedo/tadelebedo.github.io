@@ -158,6 +158,14 @@ def nobreak(t):
     return re.sub(r'\b[A-Za-z]+-\d+\w*', r'<span class="nb">\g<0></span>', t)
 
 
+def opening(body, fallback):
+    """The text from the first real paragraph on, without picture captions (a paragraph all in italics), code or tables."""
+    s = BeautifulSoup(body, 'html.parser')
+    text = [p.get_text(' ', strip=True) for p in s.find_all('p')
+            if not p.find_parent(['blockquote', 'li', 'td', 'th']) and not (p.find('em') and p.get_text(strip=True) == p.find('em').get_text(strip=True))]
+    return re.sub(r'\s+([.,;:!?)])', r'\1', ' '.join(t for t in text if t)) or fallback
+
+
 def when(iso):
     return datetime.datetime.fromisoformat(iso.replace('Z', '+00:00'))
 
@@ -227,7 +235,7 @@ def main():
         body, pic, maths = clean(d['bodyHTML'])
         words = len(re.findall(r'\w+', d['bodyText'] or ''))
         posts.append(dict(d, title=title, slug=slugs[n], body=body, pic=pic, maths=maths, minutes=max(1, round(words / 200)),
-                          desc=summary(d['bodyText']) or title, link=f"{BASE}blog/{slugs[n]}/"))
+                          desc=summary(opening(body, d['bodyText'])) or title, link=f"{BASE}blog/{slugs[n]}/"))
     posts.sort(key=lambda p: p['createdAt'], reverse=True)
 
     live = {p['slug'] for p in posts}
